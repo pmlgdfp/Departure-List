@@ -6,6 +6,14 @@ The departure list of your airport.
 
 ![Departure List](images/departure-list.png)
 
+## Install and use, in short
+
+1. Download [`Departure-List-Setup.exe`](download/Departure-List-Setup.exe?raw=true), close EuroScope and open the installer. Choose the **Plugins** folder of the package of your vACC.
+2. Open EuroScope: **OTHER SET** > **Plug-ins...** > **Load** > **Departure-List.dll**. In the same window, move your displays to the list **Allowed to draw on types**.
+3. The window appears on the radar. Type `.LFRDEP` and press <kbd>Enter</kbd> to close it or open it again.
+
+## Introduction
+
 ### What it is
 
 The **Departure List** shows the flights about to leave your airport, with the slot, the stand, the SID, the squawk, the cleared level and the state.
