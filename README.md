@@ -2,13 +2,15 @@
 
 The departure list of your airport.
 
-**English** · [Português](README.pt.md) · [Download](download) · [Manual in PDF](manual/Departure-List-Manual-EN.pdf)
+**English** · [Português](README.pt.md) · [Download](https://github.com/pmlgdfp/Departure-List/releases/latest) · [Manual in PDF](manual/Departure-List-Manual-EN.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/Departure-List/total?label=downloads)
 
 ![Departure List](images/departure-list.png)
 
 ## Install and use, in short
 
-1. Download [`Departure-List-Quick.exe`](download/Departure-List-Quick.exe?raw=true), close EuroScope and double-click it. It installs everything by itself.
+1. Download [`Departure-List-Quick.exe`](https://github.com/pmlgdfp/Departure-List/releases/latest/download/Departure-List-Quick.exe), close EuroScope and double-click it. It installs everything by itself.
 2. Open EuroScope: it is already on.
 3. The window appears on the radar. Type `.LFRDEP` and press <kbd>Enter</kbd> to close it or open it again.
 
@@ -34,14 +36,14 @@ The **Departure List** shows the flights about to leave your airport, with the s
 
 ### What there is to download
 
-Everything is on the project page, in the folder [`download`](download). Choose **one** of these files:
+Everything is on the project page, in [Releases](https://github.com/pmlgdfp/Departure-List/releases/latest). Choose **one** of these files:
 
 | File | What it is for |
 |---|---|
-| [`Departure-List-Quick.exe`](download/Departure-List-Quick.exe?raw=true) | Quick. Double-click it and it is done: it finds EuroScope, installs the tool and switches it on. Double-click it again to take it out. |
-| [`Departure-List-Setup.exe`](download/Departure-List-Setup.exe?raw=true) | Normal. Installer where you choose the folder. |
-| [`Departure-List.zip`](download/Departure-List.zip?raw=true) | The plug-in, this manual and the licences, to copy by hand. |
-| [`Departure-List.dll`](download/Departure-List.dll?raw=true) | Only the plug-in. |
+| [`Departure-List-Quick.exe`](https://github.com/pmlgdfp/Departure-List/releases/latest/download/Departure-List-Quick.exe) | Quick. Double-click it and it is done: it finds EuroScope, installs the tool and switches it on. Double-click it again to take it out. |
+| [`Departure-List-Setup.exe`](https://github.com/pmlgdfp/Departure-List/releases/latest/download/Departure-List-Setup.exe) | Normal. Installer where you choose the folder. |
+| [`Departure-List.zip`](https://github.com/pmlgdfp/Departure-List/releases/latest/download/Departure-List.zip) | The plug-in, this manual and the licences, to copy by hand. |
+| [`Departure-List.dll`](https://github.com/pmlgdfp/Departure-List/releases/latest/download/Departure-List.dll) | Only the plug-in. |
 
 ### The quick way
 
