@@ -1,0 +1,2 @@
+block DEPARTURE-LIST
+swap DepartureList*.txt m_Visible:1 => m_Visible:0
