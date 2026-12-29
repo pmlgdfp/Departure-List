@@ -20,7 +20,7 @@ There is also the normal installer, the `.zip` and the single files: see [Instal
 
 ### What it is
 
-The **Departure List** shows the flights about to leave your airport, with the slot, the stand, the SID, the squawk, the cleared level and the state.
+The **Departure List** shows the flights about to leave your airport, with the slot, the stand, the SID, the squawk, the cleared level and the state. It also brings the **Global Departure List**, with the flights about to leave aerodromes without a tower.
 
 ### What it is for
 
@@ -107,6 +107,10 @@ To choose by hand, type `.LFRAIRPORT` and the ICAO code, for example `.LFRAIRPOR
 | **3** | Column headers. |
 | **4** | One flight per line, always in green. |
 
+### The Global Departure List
+
+![The Global Departure List](images/global-departure-list-numbered.png)
+
 ### The columns
 
 | Name | Meaning |
@@ -116,7 +120,7 @@ To choose by hand, type `.LFRAIRPORT` and the ICAO code, for example `.LFRAIRPOR
 | **ATYPE** | Aircraft type. |
 | **STD** | Stand. |
 | **ADES** | Destination. |
-| **SID** | Assigned departure. |
+| **SID** | Assigned departure, or **RWY HDG**, a heading or a point. |
 | **ASSR** | Assigned squawk. |
 | **CFL** | Cleared level, in hundreds of feet. |
 | Box | Ticked: the clearance has been given. |
@@ -137,6 +141,14 @@ To choose by hand, type `.LFRAIRPORT` and the ICAO code, for example `.LFRAIRPOR
 2. Choose the value in the list that opens. The mouse wheel goes up and down.
 3. Read the clearance to the pilot and click the box: it gets a tick.
 4. Click **STS** to give the next state.
+5. For after take-off, the list of the **SID** also has **RWY HDG**, **HDG...** (a heading) and **DCT...** (a point). The column shows it until the aircraft takes off, also on the other controllers with the plug-in.
+
+### Departures from aerodromes without a tower
+
+1. Type `.LFRGDL` and press <kbd>Enter</kbd>: the **Global Departure List** opens. Do it again to close it.
+2. Give the squawk in the **ASSR** column.
+3. Click the **DEP** column, which shows the next step: **EST** opens the TopSky window where you give the clearance, **DEP** marks the departure and **ABT** cancels it.
+4. Tower and approach see the aerodromes up to 60 NM away. A centre sees those of the whole country.
 
 ### Working with the list
 
@@ -151,6 +163,7 @@ To choose by hand, type `.LFRAIRPORT` and the ICAO code, for example `.LFRAIRPOR
 | Command | What it does |
 |---|---|
 | `.LFRDEP` | Opens or closes the list. |
+| `.LFRGDL` | Opens or closes the Global Departure List. |
 | `.LFRAIRPORT XXXX` | Chooses the airport. |
 
 ## If something goes wrong

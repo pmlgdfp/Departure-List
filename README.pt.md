@@ -20,7 +20,7 @@ Também há o instalador normal, o `.zip` e os ficheiros soltos: está tudo em [
 
 ### O que é
 
-A **Departure List** mostra os voos que vão partir do teu aeroporto, com o slot, a stand, a SID, o squawk, o nível autorizado e o estado.
+A **Departure List** mostra os voos que vão partir do teu aeroporto, com o slot, a stand, a SID, o squawk, o nível autorizado e o estado. Traz também a **Global Departure List**, com os voos que vão partir de aeródromos sem torre.
 
 ### Para que serve
 
@@ -107,6 +107,10 @@ Para escolher à mão escreve `.LFRAIRPORT` e o código ICAO, por exemplo `.LFRA
 | **3** | Cabeçalho das colunas. |
 | **4** | Um voo por linha, sempre em verde. |
 
+### A Global Departure List
+
+![A Global Departure List](images/global-departure-list-numbered.png)
+
 ### As colunas
 
 | Nome | Significado |
@@ -116,7 +120,7 @@ Para escolher à mão escreve `.LFRAIRPORT` e o código ICAO, por exemplo `.LFRA
 | **ATYPE** | Tipo de avião. |
 | **STD** | Stand. |
 | **ADES** | Destino. |
-| **SID** | Saída atribuída. |
+| **SID** | Saída atribuída, ou **RWY HDG**, uma proa ou um ponto. |
 | **ASSR** | Squawk atribuído. |
 | **CFL** | Nível autorizado, em centenas de pés. |
 | Quadrado | Com visto: a autorização já foi dada. |
@@ -137,6 +141,14 @@ Para escolher à mão escreve `.LFRAIRPORT` e o código ICAO, por exemplo `.LFRA
 2. Escolhe o valor na lista que abre. A roda do rato anda para cima e para baixo.
 3. Lê a autorização ao piloto e clica no quadrado: fica com o visto.
 4. Clica em **STS** para dar o estado seguinte.
+5. Para depois de descolar, a lista da **SID** também tem **RWY HDG**, **HDG...** (uma proa) e **DCT...** (um ponto). A coluna passa a dizê-lo até o avião descolar, também nos outros controladores com o plugin.
+
+### Partidas de aeródromos sem torre
+
+1. Escreve `.LFRGDL` e carrega em <kbd>Enter</kbd>: abre a **Global Departure List**. Outra vez fecha-a.
+2. Dá o squawk na coluna **ASSR**.
+3. Clica na coluna **DEP**, que diz o passo seguinte: **EST** abre a janela do TopSky onde dás a autorização, **DEP** marca a saída e **ABT** anula.
+4. A torre e a aproximação veem os aeródromos até 60 NM. Um centro vê os do país todo.
 
 ### Mexer na lista
 
@@ -151,6 +163,7 @@ Para escolher à mão escreve `.LFRAIRPORT` e o código ICAO, por exemplo `.LFRA
 | Comando | O que faz |
 |---|---|
 | `.LFRDEP` | Abre ou fecha a lista. |
+| `.LFRGDL` | Abre ou fecha a Global Departure List. |
 | `.LFRAIRPORT XXXX` | Escolhe o aeroporto. |
 
 ## Se algo correr mal
